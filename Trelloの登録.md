@@ -19,7 +19,7 @@
 
 (5) 表示されたドロップダウンの、表示名の横にあるカッコ()で囲まれたユーザーネームを確認します。
 
-
+![ユーザーネームの位置](https://github.com/igakilab/gt-tasks-projects/wiki/images/trello-username.png)
 
 ユーザーネームを確認したら担当者までお知らせください。  
 igakilabのチームへ招待します。
